@@ -5,9 +5,22 @@ import "@house/tokens/theme.css";
 import "@house/react/styles.css";
 import "./globals.css";
 
+const description =
+  "Turn serialized-fiction scripts into multi-character audio episodes with AI voice generation, character continuity, audio quality checks, and production workflows.";
+
 export const metadata: Metadata = {
-  title: "AudioForge",
-  description: "Script in. Hindi multi-character episode out.",
+  title: "AudioForge — Script to Audio Episode Production",
+  description,
+  openGraph: {
+    title: "AudioForge — Script to Audio Episode Production",
+    description,
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AudioForge — Script to Audio Episode Production",
+    description,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
